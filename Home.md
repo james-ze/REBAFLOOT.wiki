@@ -5,12 +5,12 @@
 
 ## Integrantes
 1. Velásquez Boyacá James - jvelasquezbo@unal.edu.co
-2. Mesa Guevara Hans - Hmesa@unal.edu.co
-3. Guisao Argote Habib -
+2. Mesa Guevara Hans - hmesa@unal.edu.co
+3. Guisao Argote Habib - guisaoa@unal.edu.co
 
 
 ### Introducción
-Rebafloot es un robot que nace con la idea de afrontar el objetivo numero 14 (vida submarina) planteado en la agenda 20-30 (Objetivos de desarrollo sostenible) de la ONU. Donde nosotros como estudiantes de primer semestre de Ingeniería Electrónica en la Universidad Nacional de Colombia en la materia de taller plantamos un prototipo robótico que busca limpiar la superficie marina 
+Rebafloot es un robot que nace con la idea de afrontar el objetivo numero 14 (vida submarina) planteado en la agenda 20-30 (Objetivos de desarrollo sostenible) de la ONU. Donde nosotros como estudiantes de primer semestre de Ingeniería Electrónica de la Universidad Nacional de Colombia en la materia de taller, plantamos un prototipo robótico que busca limpiar los residuos contaminantes que se encuentran en la superficie marina haciendo uso de el desarrollo de software y hardware aplicados en la Electrónica 
 
 
 
