@@ -1,1 +1,0 @@
-![Imagen de WhatsApp 2023-11-30 a las 16 24 48_f2b1b504](https://github.com/james-ze/REBAFLOOT/assets/144866181/1428cdc5-0c2c-4395-af5d-0607051abbb1)
