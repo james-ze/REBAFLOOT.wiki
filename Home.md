@@ -1,10 +1,15 @@
 # Titulo del proyecto
 
 ![Imagen de WhatsApp 2023-11-30 a las 16 24 48_f2b1b504](https://github.com/james-ze/REBAFLOOT/assets/144866181/a0888ac7-3fee-4288-bd36-9db1c6327bf8)
+
+
 ## Integrantes
-1. Velasquez Boyaca James - jvelasquezbo@unal.edu.co
-2. Mesa Guevara Hans - 
+1. Velásquez Boyacá James - jvelasquezbo@unal.edu.co
+2. Mesa Guevara Hans - Hmesa@unal.edu.co
 3. Guisao Argote Habib -
+
+
+### Introducción
 Rebafloot es un robot que nace con la idea de afrontar el objetivo numero 14 (vida submarina) planteado en la agenda 20-30 (Objetivos de desarrollo sostenible) de la ONU. Donde nosotros como estudiantes de primer semestre de Ingeniería Electrónica en la Universidad Nacional de Colombia en la materia de taller plantamos un prototipo robótico que busca limpiar la superficie marina 
 
 
