@@ -17,3 +17,6 @@ https://github.com/johnnycubides/appinventor-upy-ulua-socket-connect/tree/main/d
 
 https://github.com/james-ze/REBAFLOOT/blob/main/control%20remoto
 
+* codigo final de nuestro proyecto
+
+https://github.com/james-ze/REBAFLOOT/blob/main/codigo%20final
