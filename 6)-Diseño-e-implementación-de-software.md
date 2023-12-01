@@ -9,7 +9,7 @@ https://github.com/james-ze/REBAFLOOT/blob/main/Codigo%20l29-3d
 
 aquí usamos appinventor y micropython
 
-*información sobre el control (propiedad: JHONNY CUBIDES )
+* información sobre el control (propiedad: JHONNY CUBIDES )
 
 https://github.com/johnnycubides/appinventor-upy-ulua-socket-connect/tree/main/digital-controller
 
