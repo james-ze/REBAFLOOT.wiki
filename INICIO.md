@@ -15,7 +15,7 @@ Rebafloot es un robot que nace con la idea de afrontar el objetivo numero 14 (vi
 #### Poster prototipo
 ![Copia de Copia de Plantilla Encuentro Ingenia Futuro 2023-2S gslides](https://github.com/james-ze/REBAFLOOT/assets/144866181/42aa1794-f443-4e0d-a57b-004b8eb24ca8)
 
-#### Foto BANNER
+#### Foto Banner
 ![Imagen de WhatsApp 2023-12-01 a las 01 15 08_fe52f309](https://github.com/james-ze/REBAFLOOT/assets/144866181/d683af06-68c8-4dd0-8f9c-7ccc7cb7b43a)
 
 ##### Video Prototipo
