@@ -21,4 +21,5 @@ Para la implementación del modulo de carga cd42-mh fue necesario que nuestro pr
 ![Imagen de WhatsApp 2023-12-01 a las 06 32 12_98ea18ec](https://github.com/james-ze/REBAFLOOT/assets/144866181/16641c86-9315-458b-92b5-26fd7f2aad87)
 
 Imagen en PDF
-[Imagen de WhatsApp 2023-12-01 a las 06.32.12_27a5bdc0.pdf](https://github.com/james-ze/REBAFLOOT/files/13526052/Imagen.de.WhatsApp.2023-12-01.a.las.06.32.12_27a5bdc0.pdf)
+
+[esquematico.pdf](https://github.com/james-ze/REBAFLOOT/files/13526066/esquematico.pdf)
