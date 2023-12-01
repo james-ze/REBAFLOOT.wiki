@@ -1,6 +1,6 @@
 # Estructura 
 
-Nosotros creamos nuestra propia estructura a partir de materiales de bajo costo como lo fueron:
+Nosotros queríamos construir un robot que ademas de ayudar al medio ambiente fuera capas de ser ecológico a la vez y para lograr esto desarrollamos su estructura a partir de materiales de bajo costo como lo fueron:
 
 * Porta alimentos
 * madera reciclada
