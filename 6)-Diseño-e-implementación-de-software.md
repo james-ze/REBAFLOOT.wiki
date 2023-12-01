@@ -7,10 +7,13 @@ https://github.com/james-ze/REBAFLOOT/blob/main/Codigo%20l29-3d
 
 ## Código control remoto
 
-aqui usamos appinventor y micropython
+aquí usamos appinventor y micropython
 
-*informacion sobre el control (propiedad: JHONNY CUBIDES )
+*información sobre el control (propiedad: JHONNY CUBIDES )
 
 https://github.com/johnnycubides/appinventor-upy-ulua-socket-connect/tree/main/digital-controller
 
+* Código control
+
+https://github.com/james-ze/REBAFLOOT/blob/main/control%20remoto
 
